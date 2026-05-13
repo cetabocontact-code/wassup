@@ -1,0 +1,4 @@
+.private_data/
+__pycache__/
+*.pyc
+.web_server.pid
